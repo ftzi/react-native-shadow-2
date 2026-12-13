@@ -1,3 +1,7 @@
+### 7.1.4 - 2026-12-13
+
+- Show lifetime downloads in the README badge
+
 ### 7.1.3 - 2026-11-16
 
 - Update README and fix typos in the documentation and code comments
